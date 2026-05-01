@@ -51,10 +51,3 @@ This prototype normalizes obvious inconsistencies from the workbook, including:
 - `Regonal` / `Regonial` → `Regional`
 - mixed comma-separated state and city lists split into lookup tables
 
-## Recommended next version
-For a production build, convert this into:
-- a Postgres/Supabase backend
-- dedicated detail pages per study/vendor
-- user-facing taxonomy management
-- admin data entry forms
-- optional map view by state
